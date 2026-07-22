@@ -38,10 +38,10 @@ I've set up this project to make it so the steps to get the environments you nee
 - `sbrempty.bin`
   - We write this to a device using `megarec` to help clear existing information from it
   - We use `megarec.exe` to write this to the device.
-- `2118it.bin` 9210-8i HBA mode
-- `2118ir.bin` 9210-8i Integrated RAID mode
-- `2114it.bin` 9211-4i HBA mode
-- `2114ir.bin` 9211-4i Integrated RAID mode
+- `2118it.bin` 9210-8i HBA mode P20 version
+- `2118ir.bin` 9210-8i Integrated RAID mode P20 version
+- `2114it.bin` 9211-4i HBA mode P20 version
+- `2114ir.bin` 9211-4i Integrated RAID mode P20 version
 
 #### Physical peripherals
 
